@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Vale — an open world quest</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10131f; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100%; }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; image-rendering: auto;
+           box-shadow: 0 0 60px rgba(0,0,0,.7); border-radius: 6px; background: #79a85b; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
